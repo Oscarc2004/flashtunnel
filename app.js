@@ -1,8 +1,8 @@
 // Configuración centralizada de enlaces de descarga de FlashTunnel VPN
 const FLASHTUNNEL_CONFIG = {
-  version: "1.0.10",
-  apkArm64Url: "https://github.com/Oscarc2004/flashtunnel/releases/latest/download/FlashTunnel-v1.0.10-arm64.apk",
-  apkUniversalUrl: "https://github.com/Oscarc2004/flashtunnel/releases/latest/download/FlashTunnel-v1.0.10-Universal.apk",
+  version: "1.0.11",
+  apkArm64Url: "https://github.com/Oscarc2004/flashtunnel/releases/latest/download/FlashTunnel-v1.0.11-arm64.apk",
+  apkUniversalUrl: "https://github.com/Oscarc2004/flashtunnel/releases/latest/download/FlashTunnel-v1.0.11-Universal.apk",
   // Si deseas enlazar tu ficha de Amazon Appstore, pega la URL aquí:
   amazonAppstoreUrl: ""
 };
